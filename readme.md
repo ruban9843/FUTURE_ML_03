@@ -81,15 +81,6 @@ streamlit run chatbot.py
 
 ---
 
-## 📌 Credits
-
-Built with ❤️ by [Yasser](https://github.com/yasser0311)
-Powered by LangChain + Groq + Streamlit
-
-````
-
----
-
 ## ✅ `.gitignore`
 
 Create a `.gitignore` file to avoid pushing sensitive or unnecessary files:
